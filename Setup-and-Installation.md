@@ -4,6 +4,12 @@ Video of installation and setup: https://youtu.be/CCXxvzHVPIQ
 
 ## Installation
 
+### From the Marketplace
+
+Subscribe to [https://www.unrealengine.com/marketplace/target-system-component-plugin](https://www.unrealengine.com/marketplace/target-system-component-plugin), and Hit the button "Install in the Engine" button from the Vault. Then, ensure the plugin is enabled for your project.
+
+### Manual Installation
+
 Download the latest `TargetSystem.zip` pre-built plugin zip from the [Release page](https://github.com/mklabs/ue4-targetsystemplugin/releases), and drop the content in your project's `Plugins` folder. Then, load up Unreal Editor, check the Plugins page and see if `TargetSystem` plugin is enabled.
 
 ## Setup
