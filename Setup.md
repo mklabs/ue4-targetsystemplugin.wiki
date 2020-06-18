@@ -19,18 +19,9 @@ The first step is to attach the `TargetSystemComponent` UActorComponent to your 
 
 ![added_component](https://user-images.githubusercontent.com/113832/50560535-429a1280-0d02-11e9-901c-912ed6d57cc0.png)
 
-**Options**
+Once done, you can click on the TargetSystem component in the components list and adjust options to your liking. Check the [Configuration](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Configuration) page for more information on these.
 
-![options](https://user-images.githubusercontent.com/113832/50560589-b3412f00-0d02-11e9-9603-84ce70a98bdb.png)
-
-- `float MinimumDistanceToEnable`: The minimum distance to enable target locked on.
-- `TSubclassOf<AActor> TargetableActors`: The AActor Subclass to search for targetable Actors.
-- `TSubclassOf<UUserWidget> TargetLockedOnWidgetClass`: The Widget Class to use when locked on Target. If not defined, will fallback to a Text-rendered widget with a single O character.
-- `float TargetLockedOnWidgetDrawSize`: The Widget Draw Size for the Widget class to use when locked on Target.
-- `float BreakLineOfSightDelay`: The amount of time to break line of sight when actor gets behind an Object.
-- `float StartRotatingThreshold`: Lower this value is, easier it will be to switch new target on right or left.
-- `bool ShouldControlRotationWhenLockedOn`: Whether or not the character rotation should be controlled when Target is locked on. If true, it'll set the value of bUseControllerRotationYaw and bOrientationToMovement variables on Target locked on / off. Set it to true if you want the character to rotate around the locked on target to enable you to setup strafe animations.
-- `FVector TargetLockedOnWidgetRelativeLocation`: The Relative Location to apply on Target LockedOn Widget when attached to a target.
+![image](https://user-images.githubusercontent.com/113832/85067355-d68ac300-b1b0-11ea-8d4a-133f83d0c81d.png)
 
 ## 2. Setup a bind to Target a new Actor
 
