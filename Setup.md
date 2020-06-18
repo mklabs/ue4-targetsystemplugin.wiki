@@ -1,24 +1,13 @@
-Setting up the Target System plugin should be straightforward. This page intends to describe the installation process as well as the project setup to enable targeting in your scene / level.
-
-## Installation
-
-### From the Marketplace
-
-Subscribe to [https://www.unrealengine.com/marketplace/target-system-component-plugin](https://www.unrealengine.com/marketplace/target-system-component-plugin), and Hit the button "Install in the Engine" button from the Vault. Then, ensure the plugin is enabled for your project.
-
-### Manual Installation
-
-Download the latest `TargetSystem.zip` pre-built plugin zip from the [Release page](https://github.com/mklabs/ue4-targetsystemplugin/releases), and drop the content in your project's `Plugins` folder. Then, load up Unreal Editor, check the Plugins page and see if `TargetSystem` plugin is enabled.
+Setting up the Target System plugin should be straightforward. This page intends to describe the project setup to enable targeting in your scene / level.
 
 ## Setup
 
 To make things easier, you should start your project with a Third Person Blueprint template. That being said, setting up this plugin to work on an existing project should be the same process and as easy to setup.
 
-The plugin comes with 3 Classes:
+The plugin comes with 2 Classes:
 
 - `TargetSystemComponent`: This is the main class, which is an Actor Component and should be attached to your PlayerCharacter blueprint.
-- `TargetSystemLockOnWidget`: This is a UUserWidget which is used by default to attach a widget component on an Actor when targeting is enabled. You can and should override this component with the `TargetLockedOnWidgetClass` option. Note that the plugin includes a Widget Blueprint (`WBP_LockOn`) with a simple Target Lock On image which should be a little nicer on the screen.
-- `TargetSystemTargetableInterface`: A simple interface you can use on your targetable actors to enable or prevent the targeting on this specific Actor. It has a single method `IsTargetable` which return false by default, and can be overridden to plug-in your custom logic to prevent the targeting for this Actor (like an `IsAlive` state, or if the health of this character is > 0).
+- `TargetSystemTargetableInterface`: A simple interface you can use on your targetable actors to enable or prevent the targeting on this specific Actor. It has a single method `IsTargetable` which return false by default, and can be overridden to plug-in your custom logic to prevent the targeting for this Actor (like a `IsAlive` state, or if the health of this character is > 0).
 
 ### 1. Attach the TargetSystemComponent
 
