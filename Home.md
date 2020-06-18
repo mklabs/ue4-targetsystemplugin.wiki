@@ -16,7 +16,7 @@ Download the latest `TargetSystem.zip` pre-built plugin zip from the [Release pa
 
 ## Setup
 
-Check the [Setup](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Setup-and-Installation) to get started, the [Configuration](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Configuration) to customize the system's behaviour, or [Blueprint Functions and Events](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Blueprint-Functions-and-Events) to learn more on these.
+Check the [Setup](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Setup) to get started, the [Configuration](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Configuration) to customize the system's behaviour, or [Blueprint Functions and Events](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Blueprint-Functions-and-Events) to learn more on these.
 
 ## License
 
