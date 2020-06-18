@@ -42,29 +42,29 @@ Once done, you can hit the Play button and see if it works.
 
 ![target_lockon_default](https://user-images.githubusercontent.com/113832/50560754-357e2300-0d04-11e9-8cb1-02c616ba9f82.PNG)
 
-## 3. Setup the TargetLockedOnWidgetClass option
+## 3. Setup the Locked On Widget
 
-By default, when the `TargetLockedOnWidgetClass` is not defined, the system will fallback to a custom and basic `UUserWidget` with a single capital "O" letter, which is pretty ugly. Included in this plugin, there is a `WBP_LockOn` widget blueprint you can use instead of the default widget. It is a simple UMG widget with a basic Target LockOn icon.
+By default, the `TargetLockedOnWidgetClass` is set to the UMG Widget included in this plugin. You can override and extend this Widget or use a custom one.
 
 To change the target lock on widget, simply define a new Widget for `TargetLockedOnWidgetClass` option.
 
 ![target_lockon_widget_select](https://user-images.githubusercontent.com/113832/50560793-7d04af00-0d04-11e9-895c-51d6afd07cf2.PNG)
 
-The result should be a bit nicer on the screen:
+Added in 1.25.0, you can specify a Bone name, with `LockedOnWidgetParentSocket`, for the widget to be attached on if the Actor has a Mesh component. It is set to `spine_03` by default, but you can change it to any valid bone. If set to NONE, the widget will be attached to the Root component instead of the Mesh component (or if it doesn't have a Mesh, in which case the `LockedOnWidgetParentSocket` option has no effect.
 
-![target_lockon_with_widget](https://user-images.githubusercontent.com/113832/50560841-fc927e00-0d04-11e9-8132-75ee015ff57a.PNG)
-
-If the relative location of the widget needs to be changed, you can do so with `TargetLockedOnWidgetRelativeLocation` vector option, namely with the Z axis to make it lower or higher relative to the root component of the targeted actor.
-
-If you decide to change the `TargetLockedOnWidgetClass` widget with a custom one, the `TargetLockedOnWidgetDrawSize` could be changed as well.
+If the relative location of the widget needs to be changed, you can do so with `TargetLockedOnWidgetRelativeLocation` vector option, namely with the Z axis to make it lower or higher relative to the parent component widget (RootComponent or Mesh).
 
 ## 4. Switch Targets with Axis Input
 
-Switching targets can be done with Axis input, either with mouse or gamepad input. To do so, you need to bind the "Turn" input action for both mouse / gamepad (or only the ones that you're interested in switching targets with) with `TargetActorWithAxisInput` method which takes `AxisInput` as a parameter:
+Switching targets can be done with Axis input, either with mouse or gamepad input. To do so, you need to bind the "Turn" or "TurnRate" input action for both mouse / gamepad (or only the ones that you're interested in switching targets with) with `TargetActorWithAxisInput` method which takes `AxisInput` as a parameter:
 
 ![target_actor_with_axis_input](https://user-images.githubusercontent.com/113832/50560927-e3d69800-0d05-11e9-9aea-41cec36c47e9.PNG)
 
 Doing this should allow you to switch targets, either to the right or left, based on Mouse or Gamepad stick axis inputs.
+
+For Gamepads, the Axis value only goes to either -1.0 or 1.0, it might be too low for it to exceed your configured StartRotatingThreshold. In this case, you should use two different Input events for mouse and gamepad (In ThirdPerson template, usually "Turn" if four the mouse and "TurnRate" is for the gamepad). For the TurnRate input, you should multiply the Axis value by a set amount to allow it to reach your StartRotatingThreshold.
+
+![target_system_gamepad_setup](https://user-images.githubusercontent.com/113832/85066292-fb7e3680-b1ae-11ea-9bb5-af9716e8264a.png)
 
 Note that the `StartRotatingThreshold` option (by default set to 1.5) is used to determine when the switching should happen. Lower this value is, easier it will be to switch to new target on right or left.
 
