@@ -1,5 +1,13 @@
 Setting up the Target System plugin should be straightforward. This page intends to describe the project setup to enable targeting in your scene / level.
 
+## Setting up the Plugin as a Project's plugin
+
+- Clone the repository inside your project's `Plugins` folder, or download the latest release and extract it into your project's `Plugins` folder.
+- Put `Config/DefaultInput.ini` from the plugin folder inside your project's config folder. If your project already have this .ini file, merge it into yours (this step is only required if you wish to use the provided example Test map within the plugin, it just ensures the Inputs from Third Person Template are enable for your project. If you start off from the Third Person Template, you can skip this step)
+- Regenerate Visual Studio project files and build your projects.
+- Launch the project, and enable plugin content viewer ("Show Plugin Content" in View Options dropdown). This will show contents of the plugin in your content browser.
+- Open `/TargetSystem/Maps/TargetSystemTestMap` map to see it in action.
+
 ## Setup
 
 To make things easier, you should start your project with a Third Person Blueprint template. That being said, setting up this plugin to work on an existing project should be the same process and as easy to setup.
