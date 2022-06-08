@@ -8,7 +8,7 @@ It was first developed and tested in Blueprints following the implementation of 
 
 ### From the Marketplace
 
-Subscribe to [https://www.unrealengine.com/marketplace/target-system-component-plugin](https://www.unrealengine.com/marketplace/target-system-component-plugin), and Hit the button "Install in the Engine" button from the Vault. Then, ensure the plugin is enabled for your project.
+Subscribe to [https://www.unrealengine.com/marketplace/target-system-component-plugin](https://www.unrealengine.com/marketplace/target-system-component-plugin), and Hit the button "Install in the Engine" button from the Vault. Then, ensure the plugin is enabled for your project (see [Setup](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Setup) for more detail).
 
 ### Manual Installation
 
