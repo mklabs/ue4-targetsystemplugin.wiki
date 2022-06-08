@@ -27,7 +27,7 @@ The first step is to attach the `TargetSystemComponent` UActorComponent to your 
 
 ![added_component](https://user-images.githubusercontent.com/113832/50560535-429a1280-0d02-11e9-901c-912ed6d57cc0.png)
 
-Once done, you can click on the TargetSystem component in the components list and adjust options to your liking. Check the [Configuration](https://github.com/andrewcreekmore/ue4-targetsystemplugin/wiki/Configuration) page for more information on these.
+Once done, you can click on the TargetSystem component in the components list and adjust options to your liking. Check the [Configuration](https://github.com/mklabs/ue4-targetsystemplugin/wiki/Configuration) page for more information on these.
 
 ![image](https://user-images.githubusercontent.com/113832/85067355-d68ac300-b1b0-11ea-8d4a-133f83d0c81d.png)
 
